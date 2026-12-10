@@ -35,6 +35,9 @@ collections:
   guides:
     output: true
     permalink: /guides/:slug/
+  autonomous-multi-agent-systems:
+    output: true
+    permalink: /autonomous-multi-agent-systems/:slug/
 
 # Defaults
 defaults:
@@ -64,6 +67,13 @@ defaults:
       type: "guides"
     values:
       layout: "post"
+  - scope:
+      path: ""
+      type: "autonomous-multi-agent-systems"
+    values:
+      layout: "post"
+      series: "autonomous-multi-agent-systems"
+      series_name: "Autonomous Multi-Agent Systems"
 
 # Exclude from build
 exclude:

@@ -104,6 +104,8 @@ If the harness is in place but agents still lose reasoning over time — [Decisi
 
 For a specific in-the-wild example of the Silent Cascade pattern — where an orchestrator agent disappears for 8 hours and produces nothing — [When the Agent Goes Silent, Nothing Is Happening](/blogs/silent-failure-in-agentic-system/#the-8-hour-wall) documents the incident and the Rule #6 decomposition fix.
 
+For the execution readiness layer that sits before these failures — the check that runs before an agent starts — [Why Your Agent Stops After Planning](/blogs/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/#the-pattern) classifies the three triggers and the validation pattern that resolved 64 of 65 issues autonomously.
+
 ---
 
 *In the next post: I build a config-driven harness from scratch — stateless, observable, and designed to prevent exactly these failures. [Building a Config-Driven Agentic Harness →](/blogs/building-autonomee-config-driven-harness/#what-autonomee-is)*
