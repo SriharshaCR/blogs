@@ -149,6 +149,8 @@ The pattern you're designing is the pattern you should be using. There's no clea
 
 That's worth $40 to learn.
 
+Decomposition addresses the scope problem. The other half — knowing whether the agent is ready to start any given task — is execution confidence: [The 98% Confidence Gate](/blogs/autonomous-multi-agent-systems/the-98-percent-confidence-gate/#why-model-confidence-isnt-enough) covers the five-factor scoring model and the threshold that routes 1.5% of tasks to human review while keeping everything else running autonomously.
+
 ---
 
 **Four questions worth sitting with:**
