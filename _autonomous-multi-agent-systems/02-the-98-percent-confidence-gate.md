@@ -2,7 +2,7 @@
 layout: post
 title: "The 98% Confidence Gate: When Your Agent Should Act vs. Ask"
 date: 2026-12-09
-description: "Model confidence and execution confidence are not the same number. Five factors, a 98% threshold, and empirical data from 65 production tasks."
+description: "Model confidence and execution confidence are different. Five-factor framework, empirical data from 65 AI agent production tasks, and a free calculator to score your own agent's readiness."
 image: /assets/images/autonomous-multi-agent-systems/02-the-98-percent-confidence-gate/image-hero.webp
 image_alt: "A gate mechanism showing the 98% execution confidence threshold routing tasks to execute or escalate"
 audience: "Engineers and tech leads building or evaluating production AI agent systems"

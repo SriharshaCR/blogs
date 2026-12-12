@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Measuring Autonomy: Why Task Completion Rate Lies to You"
+title: "Measuring AI Agent Autonomy: Why Task Completion Rate Lies to You"
 date: 2026-12-11
-description: "Task completion measures whether the agent finished. Autonomy measures whether it needed you. Here's how to track the one that actually predicts scale."
+description: "AI agents can complete 100% of tasks while requiring intervention on 60% of them. The autonomy rate formula, five intervention triggers, and four-week data to reach 98.5%."
 image: /assets/images/autonomous-multi-agent-systems/03-measuring-autonomy-beyond-task-completion/image-hero.webp
 image_alt: "Two dashboard gauges side by side — task completion at 100% green, autonomy at 40% amber, same agent"
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
@@ -12,7 +12,7 @@ read_time: 5
 post_number: 3
 ---
 
-# Measuring Autonomy: Why Task Completion Rate Lies to You
+# Measuring AI Agent Autonomy: Why Task Completion Rate Lies to You
 
 An agent can complete 100% of tasks while requiring human intervention on every single one.
 

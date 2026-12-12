@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Why Your Agent Stops After Planning"
+title: "Why AI Agents Stop After Planning"
 date: 2026-12-07
-description: "Most AI agents stop between planning and execution. Three production failures — thread routing, label precedence, rate limits — trace back to one missing check."
+description: "Three production AI agent failures — thread routing, label precedence, rate limits — all trace to the same missing execution readiness check. With real data from 65 tasks."
 image: /assets/images/autonomous-multi-agent-systems/01-why-your-agent-stops-after-planning/image-hero.webp
 image_alt: "Three production failures mapped to the gap between agent planning and execution"
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
@@ -12,7 +12,7 @@ read_time: 5
 post_number: 1
 ---
 
-# Why Your Agent Stops After Planning
+# Why AI Agents Stop After Planning
 
 I had eight agent profiles routing threads to the wrong destinations. I changed the routing logic. The agent ran. The routing was still wrong. I changed it again. Same result.
 
@@ -63,7 +63,7 @@ This is an execution readiness check, not a planning step. The agents that passe
 
 On December 4, I ran my system across 65 issues. 64 resolved without my intervention. Every one of those 64 passed a readiness check before execution. The one that escalated had vague success criteria and no historical evidence for the task type — gaps that made autonomous execution the wrong call.
 
-The next post covers how to score that readiness across five factors, and what threshold actually separates safe autonomous execution from a task that needs a human.
+[The next post](/blogs/autonomous-multi-agent-systems/the-98-percent-confidence-gate/) covers how to score that readiness across five factors, and what threshold actually separates safe autonomous execution from a task that needs a human.
 
 ---
 

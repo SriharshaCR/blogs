@@ -43,14 +43,14 @@
   {% if page.image %}"image": "{{ page.image | absolute_url }}",{% endif %}
   "author": {
     "@type": "Person",
-    "name": "{{ site.author }}",
+    "name": "{{ site.author_fullname }}",
     "url": "{{ site.url }}"
   },
   "datePublished": "{{ page.date | date_to_xmlschema }}",
   "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
   "publisher": {
     "@type": "Person",
-    "name": "{{ site.author }}"
+    "name": "{{ site.author_fullname }}"
   }{% if page.tags %},
   "keywords": "{{ page.tags | join: ', ' }}"{% endif %}{% if page.series_name %},
   "isPartOf": {
@@ -121,7 +121,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "{{ site.author }}",
+  "name": "{{ site.author_fullname }}",
   "url": "{{ site.url }}",
   "sameAs": [
     "https://github.com/SriharshaCR",
