@@ -7,7 +7,7 @@ image: /assets/images/autonomous-multi-agent-systems/02-the-98-percent-confidenc
 image_alt: "A gate mechanism showing the 98% execution confidence threshold routing tasks to execute or escalate"
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
 tags: [ai-agents, multi-agent-systems, hitl, confidence-scoring, autonomous-agents]
-permalink: /autonomous-multi-agent-systems/the-98-percent-confidence-gate/
+permalink: /blog/autonomous-multi-agent-systems/the-98-percent-confidence-gate/
 read_time: 6
 post_number: 2
 has_faq: true
@@ -24,7 +24,7 @@ A model can be 95% confident in its next token and still produce an action that 
 
 Model confidence measures how certain the model is about its prediction. Execution confidence measures whether the agent has what it needs to succeed. An agent can be highly confident in a plan that has no defined success criteria, unvalidated tools, and no rollback path. That plan will fail — not because the model was wrong, but because the execution wasn't ready.
 
-This distinction cost me three gateway restarts and 15 mislabeled issues before I understood it. The gateway restart pattern is the same as [the 8-hour wall scenario](/blogs/silent-failure-in-agentic-system/#the-8-hour-wall) — an agent that started without knowing what would stop it.
+This distinction cost me three gateway restarts and 15 mislabeled issues before I understood it. The gateway restart pattern is the same as [the 8-hour wall scenario](/blog/silent-failure-in-agentic-system/#the-8-hour-wall) — an agent that started without knowing what would stop it.
 
 After those incidents, I built a gate that runs before the agent acts. On December 4, I processed 65 issues. 64 resolved autonomously. 1 escalated to me. Zero conflicts across all 65.
 

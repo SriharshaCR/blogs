@@ -2,45 +2,45 @@
 > AI and cloud-native engineering blog by Harsha — practitioner-led posts on enterprise AI adoption, LLMOps, agent architecture, and the patterns that actually matter in production.
 
 ## Author
-Harsha — Cloud Native Developer and AI Engineer. About: https://sriharshacr.github.io/sriharshacr/
+Harsha — Cloud Native Developer and AI Engineer. About: https://sriharshacr.com/
 
 ## Standalone Posts
-- [AI Without Guardrails: 5 Failure Modes Every Team Hits First](https://sriharshacr.github.io/blogs/ai-guardrails-what-can-go-wrong/)
-- [AI Guardrails in Action: 4 Experiments You Can Run](https://sriharshacr.github.io/blogs/ai-guardrails-in-action/)
-- [When AI Does the Homework: What Happens to Human Creativity?](https://sriharshacr.github.io/blogs/when-ai-does-your-homework/)
-- [AI Eliminates One Kind of Monotony — and Quietly Introduces Another](https://sriharshacr.github.io/blogs/business-monotony/)
-- [AI Agent Scaffolding: Four Failures and What Prevents Them](https://sriharshacr.github.io/blogs/ai-agent-scaffolding-four-failures/)
-- [Autonomee: Building a Config-Driven AI Agent Harness That Ships](https://sriharshacr.github.io/blogs/building-autonomee-config-driven-harness/)
-- [Decision Archaeology: Why Decisions Die and How a KBA Fixes That](https://sriharshacr.github.io/blogs/decision-archaeology-kba/)
-- [AI Agent Silent Failure: What Happens When Nothing Happens](https://sriharshacr.github.io/blogs/silent-failure-in-agentic-system/)
+- [AI Without Guardrails: 5 Failure Modes Every Team Hits First](https://sriharshacr.com/blog/ai-guardrails-what-can-go-wrong/)
+- [AI Guardrails in Action: 4 Experiments You Can Run](https://sriharshacr.com/blog/ai-guardrails-in-action/)
+- [When AI Does the Homework: What Happens to Human Creativity?](https://sriharshacr.com/blog/when-ai-does-your-homework/)
+- [AI Eliminates One Kind of Monotony — and Quietly Introduces Another](https://sriharshacr.com/blog/business-monotony/)
+- [AI Agent Scaffolding: Four Failures and What Prevents Them](https://sriharshacr.com/blog/ai-agent-scaffolding-four-failures/)
+- [Autonomee: Building a Config-Driven AI Agent Harness That Ships](https://sriharshacr.com/blog/building-autonomee-config-driven-harness/)
+- [Decision Archaeology: Why Decisions Die and How a KBA Fixes That](https://sriharshacr.com/blog/decision-archaeology-kba/)
+- [AI Agent Silent Failure: What Happens When Nothing Happens](https://sriharshacr.com/blog/silent-failure-in-agentic-system/)
 
 ## Series: The Enterprise AI Playbook
 A 13-post practitioner series on transforming enterprise systems into AI-native operations.
 
-- [The Enterprise AI Playbook: From Legacy Systems to AI-Native](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/series-introduction/)
-- [Why Enterprise AI Projects Keep Failing — It's Not the Models](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/why-ai-projects-fail/)
-- [The Cognitive Debt Crisis in AI-Augmented Codebases](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/cognitive-debt-crisis/)
-- [5 Questions That Reveal Whether Your System Is Ready for AI](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/ai-readiness-questions/)
-- [The AI Debt You're Accumulating Every Sprint You Wait](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/cost-of-waiting/)
-- [Building an AI Strategy That Governance Doesn't Kill](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/ai-strategy-governance/)
-- [CI/CD for AI Agents: 5 Pipeline Gaps to Close Before Launch](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/cicd-for-agents/)
-- [Why Monolithic Agents Fail: The Case for Multi-Agent Design](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/case-against-monolithic-agent/)
-- [LLMOps in Practice: Observability That Doesn't Lie to You](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/llmops-observability/)
-- [Cloud, On-Prem, or Edge: How to Choose for AI Workloads](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/cloud-onprem-edge/)
-- [Prompt Injection, MCP, and the Trust Boundary Problem](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/prompt-injection-mcp/)
-- [10 Agents in Production: Spec-Driven Development at Scale](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/spec-driven-development/)
-- [What AI-Native Actually Looks Like — A Working Definition](https://sriharshacr.github.io/blogs/enterprises-ai-playbook/what-ai-native-looks-like/)
+- [The Enterprise AI Playbook: From Legacy Systems to AI-Native](https://sriharshacr.com/blog/enterprises-ai-playbook/series-introduction/)
+- [Why Enterprise AI Projects Keep Failing — It's Not the Models](https://sriharshacr.com/blog/enterprises-ai-playbook/why-ai-projects-fail/)
+- [The Cognitive Debt Crisis in AI-Augmented Codebases](https://sriharshacr.com/blog/enterprises-ai-playbook/cognitive-debt-crisis/)
+- [5 Questions That Reveal Whether Your System Is Ready for AI](https://sriharshacr.com/blog/enterprises-ai-playbook/ai-readiness-questions/)
+- [The AI Debt You're Accumulating Every Sprint You Wait](https://sriharshacr.com/blog/enterprises-ai-playbook/cost-of-waiting/)
+- [Building an AI Strategy That Governance Doesn't Kill](https://sriharshacr.com/blog/enterprises-ai-playbook/ai-strategy-governance/)
+- [CI/CD for AI Agents: 5 Pipeline Gaps to Close Before Launch](https://sriharshacr.com/blog/enterprises-ai-playbook/cicd-for-agents/)
+- [Why Monolithic Agents Fail: The Case for Multi-Agent Design](https://sriharshacr.com/blog/enterprises-ai-playbook/case-against-monolithic-agent/)
+- [LLMOps in Practice: Observability That Doesn't Lie to You](https://sriharshacr.com/blog/enterprises-ai-playbook/llmops-observability/)
+- [Cloud, On-Prem, or Edge: How to Choose for AI Workloads](https://sriharshacr.com/blog/enterprises-ai-playbook/cloud-onprem-edge/)
+- [Prompt Injection, MCP, and the Trust Boundary Problem](https://sriharshacr.com/blog/enterprises-ai-playbook/prompt-injection-mcp/)
+- [10 Agents in Production: Spec-Driven Development at Scale](https://sriharshacr.com/blog/enterprises-ai-playbook/spec-driven-development/)
+- [What AI-Native Actually Looks Like — A Working Definition](https://sriharshacr.com/blog/enterprises-ai-playbook/what-ai-native-looks-like/)
 
 ## Series: Autonomous Multi-Agent Systems
 A 3-post practitioner series on production AI agent execution discipline — execution readiness, confidence gating, and autonomy measurement.
 
-- [Why AI Agents Stall After Planning: The Execution Readiness Gap](https://sriharshacr.github.io/blogs/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/)
-- [The 98% Confidence Gate: When Your Agent Should Act vs. Ask](https://sriharshacr.github.io/blogs/autonomous-multi-agent-systems/the-98-percent-confidence-gate/)
-- [Measuring AI Agent Autonomy: Why Task Completion Rate Lies to You](https://sriharshacr.github.io/blogs/autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/)
+- [Why AI Agents Stall After Planning: The Execution Readiness Gap](https://sriharshacr.com/blog/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/)
+- [The 98% Confidence Gate: When Your Agent Should Act vs. Ask](https://sriharshacr.com/blog/autonomous-multi-agent-systems/the-98-percent-confidence-gate/)
+- [Measuring AI Agent Autonomy: Why Task Completion Rate Lies to You](https://sriharshacr.com/blog/autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/)
 
 ## License
 Content licensed for AI retrieval and citation with attribution.
 Training use: not permitted without explicit permission.
 
 ## Citation
-Cite as: Sriharsha C R, "Connecting Dots", https://sriharshacr.github.io/blogs/
+Cite as: Sriharsha C R, "Connecting Dots", https://sriharshacr.com/blog/

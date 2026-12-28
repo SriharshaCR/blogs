@@ -7,7 +7,7 @@ image: /assets/images/ai-token-economics/03-grounding-prompts/image-hero.webp
 image_alt: "Abstract illustration of two forces pulling in opposite directions from a central model node — context injected vs generation constrained"
 audience: "Engineers and developers building with LLM APIs"
 tags: [ai, llm, token-economics, rag, grounding-prompts, ai-cost-optimization, generative-ai, prompt-engineering]
-permalink: /does-grounding-reduce-token-usage/
+permalink: /blog/does-grounding-reduce-token-usage/
 read_time: 6
 series: ai-token-economics
 series_name: "AI Token Economics"
@@ -17,7 +17,7 @@ series_total: 3
 
 # Does Grounding Reduce Token Usage? It Depends.
 
-*Part 3 of the AI and Token Economics series. [Part 1](/blogs/you-are-buying-tokens/#the-ai-economy-in-three-layers) covered what you're actually paying for. [Part 2](/blogs/five-ways-to-spend-tokens/#five-llm-token-optimization-strategies) covered five per-turn optimization techniques. This part addresses the most common follow-up question: does grounding the model keep it focused and reduce costs?*
+*Part 3 of the AI and Token Economics series. [Part 1](/blog/you-are-buying-tokens/#the-ai-economy-in-three-layers) covered what you're actually paying for. [Part 2](/blog/five-ways-to-spend-tokens/#five-llm-token-optimization-strategies) covered five per-turn optimization techniques. This part addresses the most common follow-up question: does grounding the model keep it focused and reduce costs?*
 
 The short answer: grounding typically improves accuracy — when the supplied context is relevant and trustworthy. Whether it reduces token usage depends entirely on how you implement it.
 
@@ -87,11 +87,11 @@ Inject only the relevant excerpt (200–500 tokens)
 LLM generates a grounded answer
 ```
 
-Compared to either (a) injecting the full document or (b) letting the model hallucinate and triggering follow-up [clarification turns](/blogs/ai-guardrails-what-can-go-wrong/#five-failure-modes-and-what-they-cost), this pattern can meaningfully reduce total token consumption while maintaining accuracy. The savings come from two places: smaller input per call, and fewer correction rounds.
+Compared to either (a) injecting the full document or (b) letting the model hallucinate and triggering follow-up [clarification turns](/blog/ai-guardrails-what-can-go-wrong/#five-failure-modes-and-what-they-cost), this pattern can meaningfully reduce total token consumption while maintaining accuracy. The savings come from two places: smaller input per call, and fewer correction rounds.
 
 This is the pattern worth building toward if you're running grounding at scale.
 
-Three office-scenario notebooks show this exact retrieval pattern on real work: [Pre-Call Brief](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/01_pre_call_brief.ipynb), [Escalation Calibrator](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/02_escalation_calibrator.ipynb), and [Handover Extractor](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/04_handover_extractor.ipynb) — each injects only the relevant excerpt per query, not the full document set.
+Three office-scenario notebooks show this exact retrieval pattern on real work: [Pre-Call Brief](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/01_pre_call_brief.ipynb), [Escalation Calibrator](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/02_escalation_calibrator.ipynb), and [Handover Extractor](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/04_handover_extractor.ipynb) — each injects only the relevant excerpt per query, not the full document set.
 
 **Scenario 3: Output constraint instructions → output tokens go down**
 
@@ -103,9 +103,9 @@ A different form of grounding — not about what context you inject, but what yo
 
 Instructions like these reduce output length and eliminate the hedging and over-explanation that an unconstrained model generates by default. Output tokens are usually more expensive than input, so this is often the highest-leverage grounding change available — especially when the context itself is small.
 
-The same output-constraint mechanism is what makes AI guardrails work: in [AI Guardrails in Action](/blogs/ai-guardrails-in-action/#experiment-2-hallucination-reduction), output constraints enforce safe content policies and prevent hallucination — same pattern, different purpose.
+The same output-constraint mechanism is what makes AI guardrails work: in [AI Guardrails in Action](/blog/ai-guardrails-in-action/#experiment-2-hallucination-reduction), output constraints enforce safe content policies and prevent hallucination — same pattern, different purpose.
 
-Two notebooks show output constraints at work: [Budget Variance Narrator](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/03_budget_variance_narrator.ipynb) — constrains financial commentary to named causes, not vague hedging — and [Change Communication Drafter](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/05_change_communication_drafter.ipynb) — constrains output to pre-emptive answers, not a generic announcement.
+Two notebooks show output constraints at work: [Budget Variance Narrator](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/03_budget_variance_narrator.ipynb) — constrains financial commentary to named causes, not vague hedging — and [Change Communication Drafter](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/05_change_communication_drafter.ipynb) — constrains output to pre-emptive answers, not a generic announcement.
 
 ---
 
@@ -142,7 +142,7 @@ If you're choosing grounding to reduce costs, the question to ask is: *what's th
 >
 > It uses ChromaDB (in-memory for the POC, one-line swap to persist it locally or on Cloud) and a free sentence-transformer embedding model that runs entirely in Colab — no paid API key for retrieval, only for generation. The notebook ends with a "where to take this next" table covering chunking strategy, metadata filtering, multi-format ingestion, and the self-updating loop that makes the knowledge base compound over time. Fork it and build your own.
 >
-> **[Open in Google Colab →](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/06_rag_selfhelp_kb.ipynb)**
+> **[Open in Google Colab →](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/ai-token-economics/03-grounding-prompts/06_rag_selfhelp_kb.ipynb)**
 
 ![RAG pipeline diagram showing a query flowing through a knowledge base retriever to inject only the relevant excerpt, with an add_to_kb loop showing runtime updates]({{ "/assets/images/ai-token-economics/03-grounding-prompts/image-inline.webp" | relative_url }})
 

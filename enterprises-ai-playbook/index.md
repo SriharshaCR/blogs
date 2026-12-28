@@ -6,5 +6,5 @@ collection: enterprises-ai-playbook
 total_posts: 13
 date: 2026-05-13
 audience: "CTOs, Developers, Architects, Engineering Managers, Platform Engineers"
-permalink: /enterprises-ai-playbook/
+permalink: /blog/enterprises-ai-playbook/
 ---

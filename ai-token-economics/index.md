@@ -6,5 +6,5 @@ collection: ai-token-economics
 total_posts: 3
 date: 2026-08-25
 audience: "Engineers and developers building with LLM APIs"
-permalink: /ai-token-economics/
+permalink: /blog/ai-token-economics/
 ---

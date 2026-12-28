@@ -6,5 +6,5 @@ collection: resourceful-ai-skill
 total_posts: 3
 date: 2026-09-21
 audience: "AI engineers, platform engineers, and technical leads building or deploying AI skills"
-permalink: /resourceful-ai-skill/
+permalink: /blog/resourceful-ai-skill/
 ---

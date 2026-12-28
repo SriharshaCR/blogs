@@ -7,7 +7,7 @@ image: /assets/images/autonomous-multi-agent-systems/03-measuring-autonomy-beyon
 image_alt: "Two dashboard gauges side by side — task completion at 100% green, autonomy at 40% amber, same agent"
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
 tags: [ai-agents, multi-agent-systems, ai-metrics, autonomous-agents, production-ai]
-permalink: /autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/
+permalink: /blog/autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/
 read_time: 5
 post_number: 3
 has_faq: true
@@ -80,7 +80,7 @@ After tagging every intervention across four weeks, the causes distribute predic
 | Novel scenario, no prior evidence | 10% |
 | Genuinely subjective judgment | 5% |
 
-The first three are solvable. Unclear success criteria means I didn't specify the task well enough — that's on the system design, not the model. Unvalidated tools means execution readiness checks weren't thorough. Missing rollback means the agent was set up to fail forward. These three trace back to [specific harness components](/blogs/ai-agent-scaffolding-four-failures/#four-failures-four-missing-components) — not to model capability.
+The first three are solvable. Unclear success criteria means I didn't specify the task well enough — that's on the system design, not the model. Unvalidated tools means execution readiness checks weren't thorough. Missing rollback means the agent was set up to fail forward. These three trace back to [specific harness components](/blog/ai-agent-scaffolding-four-failures/#four-failures-four-missing-components) — not to model capability.
 
 The 5% that requires genuine human judgment is the floor. Subjective quality calls — "does this voice match the reference?" — are legitimately human decisions. The goal isn't to eliminate that 5%. It's to protect it from being buried under the other 95%.
 

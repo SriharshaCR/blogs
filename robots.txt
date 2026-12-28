@@ -27,4 +27,4 @@ Allow: /
 
 User-agent: *
 Allow: /
-Sitemap: https://sriharshacr.github.io/blogs/sitemap.xml
+Sitemap: https://sriharshacr.com/sitemap.xml

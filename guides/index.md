@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Guides
-permalink: /guides/
+permalink: /blog/guides/
 ---
 
 <div class="guides-container">

@@ -5,7 +5,7 @@ layout: default
   <header class="post-header">
     {% if page.series_name %}
     <div class="post-series-label">
-      <a href="{{ site.baseurl }}/{{ page.series }}/">{{ page.series_name }}</a>
+      <a href="/blog/{{ page.series }}/">{{ page.series_name }}</a>
       {% if page.post_number %} &mdash; Post {{ page.post_number }} of {{ page.series_total }}{% endif %}
     </div>
     {% endif %}
@@ -20,7 +20,7 @@ layout: default
     {% if page.tags and page.tags.size > 0 %}
     <div class="post-tags">
       {% for tag in page.tags %}
-      <a href="{{ site.baseurl }}/tags/#{{ tag | strip }}" class="tag-chip">{{ tag | strip }}</a>
+      <a href="/tags/#{{ tag | strip }}" class="tag-chip">{{ tag | strip }}</a>
       {% endfor %}
     </div>
     {% endif %}

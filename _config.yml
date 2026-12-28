@@ -3,8 +3,8 @@ description: "I write about technology, AI, cloud-native engineering, leadership
 author: "Harsha"
 author_fullname: "Sriharsha C R"
 email: ""
-url: "https://sriharshacr.github.io"
-baseurl: "/blogs"
+url: "https://sriharshacr.com"
+baseurl: ""
 twitter_username: "sriharsha_cr"
 github_username: "SriharshaCR"
 linkedin_username: "sriharshacr"
@@ -12,7 +12,7 @@ linkedin_username: "sriharshacr"
 # Build settings
 markdown: kramdown
 highlighter: rouge
-permalink: pretty
+permalink: /blog/:title/
 
 kramdown:
   input: GFM
@@ -25,19 +25,19 @@ kramdown:
 collections:
   enterprises-ai-playbook:
     output: true
-    permalink: /enterprises-ai-playbook/:slug/
+    permalink: /blog/enterprises-ai-playbook/:slug/
   ai-token-economics:
     output: true
-    permalink: /ai-token-economics/:slug/
+    permalink: /blog/ai-token-economics/:slug/
   resourceful-ai-skill:
     output: true
-    permalink: /resourceful-ai-skill/:slug/
+    permalink: /blog/resourceful-ai-skill/:slug/
   guides:
     output: true
-    permalink: /guides/:slug/
+    permalink: /blog/guides/:slug/
   autonomous-multi-agent-systems:
     output: true
-    permalink: /autonomous-multi-agent-systems/:slug/
+    permalink: /blog/autonomous-multi-agent-systems/:slug/
 
 # Defaults
 defaults:

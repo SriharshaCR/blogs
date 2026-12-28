@@ -4,7 +4,7 @@ title: "GitHub Fine-Grained PAT for Colab Notebooks"
 date: 2026-11-06
 description: "Create a private GitHub repo and a repo-scoped fine-grained PAT with minimal permissions. Add it to Colab Secrets. Setup takes under 5 minutes."
 tags: [github, pat, colab, security, notebooks, python]
-permalink: /guides/github-pat-setup/
+permalink: /blog/guides/github-pat-setup/
 ---
 
 > **Last verified:** November 2026. GitHub's token UI changes periodically — if steps differ from what you see, use the official reference linked at the bottom of this guide.
@@ -118,7 +118,7 @@ print(f"Issue created: {issue.html_url}")
 
 | Notebook | Post |
 |---|---|
-| [Counsellor in Action](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/decision-archaeology-kba/counsellor_in_action.ipynb) | [Decision Archaeology](/blogs/decision-archaeology-kba/#personal-proof-meet-counsellor) |
+| [Counsellor in Action](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/decision-archaeology-kba/counsellor_in_action.ipynb) | [Decision Archaeology](/blog/decision-archaeology-kba/#personal-proof-meet-counsellor) |
 
 ---
 

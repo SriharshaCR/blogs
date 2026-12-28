@@ -7,7 +7,7 @@ image: /assets/images/autonomous-multi-agent-systems/01-why-your-agent-stops-aft
 image_alt: "Three production failures mapped to the gap between agent planning and execution"
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
 tags: [ai-agents, multi-agent-systems, execution-discipline, lessons-learned]
-permalink: /autonomous-multi-agent-systems/why-your-agent-stops-after-planning/
+permalink: /blog/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/
 read_time: 5
 post_number: 1
 has_faq: true
@@ -53,7 +53,7 @@ The root cause is the same in all three: **the agent acted before verifying exec
 
 Planning produced a valid approach each time. What planning doesn't produce: proof that the tools work, confirmation that success is measurable, or a path out when execution fails. The gap between what planning gives you and what execution requires is where agents stop.
 
-This maps to a missing harness layer — the same structural gap I covered in [AI Agent Scaffolding: Four Failures](/blogs/ai-agent-scaffolding-four-failures/#four-failures-four-missing-components).
+This maps to a missing harness layer — the same structural gap I covered in [AI Agent Scaffolding: Four Failures](/blog/ai-agent-scaffolding-four-failures/#four-failures-four-missing-components).
 
 ---
 
@@ -69,7 +69,7 @@ This is an execution readiness check, not a planning step. The agents that passe
 
 On December 4, I ran my system across 65 issues. 64 resolved without my intervention. Every one of those 64 passed a readiness check before execution. The one that escalated had vague success criteria and no historical evidence for the task type — gaps that made autonomous execution the wrong call.
 
-[The next post](/blogs/autonomous-multi-agent-systems/the-98-percent-confidence-gate/) covers how to score that readiness across five factors, and what threshold actually separates safe autonomous execution from a task that needs a human.
+[The next post](/blog/autonomous-multi-agent-systems/the-98-percent-confidence-gate/) covers how to score that readiness across five factors, and what threshold actually separates safe autonomous execution from a task that needs a human.
 
 ---
 
