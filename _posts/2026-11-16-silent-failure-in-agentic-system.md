@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "When the Agent Goes Silent, Nothing Is Happening"
+title: "AI Agent Silent Failure: What Happens When Nothing Happens"
 date: 2026-11-16
 description: "Why AI agent silent failure happens on multi-hour tasks — and the one structural rule (decompose at hour 1, not hour 8) that prevents it."
 image: /assets/images/silent-failure-in-agentic-system/image-hero.webp
 image_alt: "An overwhelmed PM agent frozen in thought, surrounded by seven disconnected architecture component cards, clock showing 8 hours elapsed"
+audience: "Engineers and tech leads building or evaluating production AI agent systems"
 tags: [ai-agents, multi-agent-systems, execution-discipline, lessons-learned]
 permalink: /silent-failure-in-agentic-system/
 read_time: 5

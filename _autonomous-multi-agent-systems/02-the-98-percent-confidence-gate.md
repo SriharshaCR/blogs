@@ -10,6 +10,14 @@ tags: [ai-agents, multi-agent-systems, hitl, confidence-scoring, autonomous-agen
 permalink: /autonomous-multi-agent-systems/the-98-percent-confidence-gate/
 read_time: 6
 post_number: 2
+has_faq: true
+faqs:
+  - q: "What is the 98% confidence gate for AI agents?"
+    a: "A five-factor scoring model that determines whether an agent should act autonomously or escalate to a human. The five factors are: clarity of success criteria (30%), evidence quality (25%), measurability of outcome (20%), tool reliability (15%), and historical precedent (10%). A combined score at or above 98% means autonomous execution is safe. Below 98% means the task needs human input."
+  - q: "How do you decide when an AI agent should act vs. ask for help?"
+    a: "By scoring the task across five factors before execution: how clearly success is defined, whether the evidence is verifiable, whether the outcome can be measured, whether the tools have been validated, and whether there is historical precedent. At 95% threshold, 3 task conflicts per 65 runs. At 98%, 0 conflicts and 1 appropriate escalation. At 99.5%, 17 unnecessary escalations — too conservative to be useful."
+  - q: "What are the five factors in an AI agent confidence score?"
+    a: "Clarity (30%): whether success criteria are specific enough to verify. Verification (25%): whether the evidence supporting the approach is checkable. Measurability (20%): whether the outcome can be confirmed without ambiguity. Tooling (15%): whether the required tools have been validated on the specific task type. Evidence (10%): whether there is historical precedent for this task succeeding autonomously."
 ---
 
 # The 98% Confidence Gate: When Your Agent Should Act vs. Ask

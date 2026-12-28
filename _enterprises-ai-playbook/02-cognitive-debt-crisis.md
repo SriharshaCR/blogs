@@ -24,7 +24,7 @@ Post 1 argued that closed data architecture is the silent killer of enterprise A
 
 ---
 
-## Technical debt vs. cognitive debt — not the same thing
+## How is cognitive debt different from technical debt?
 
 You know technical debt. Work you deferred: the refactor you'll get to next sprint, the abstraction you hardcoded because there was no time. It's future work owed. Most teams track it, tolerate it, and pay it down eventually.
 
@@ -40,7 +40,7 @@ Vibe coding (a term coined by Andrej Karpathy) is the popular name for this patt
 
 ---
 
-## Three patterns to recognize
+## What patterns create cognitive debt in AI-assisted development?
 
 ### 1. AI-generated abstractions nobody owns
 
@@ -90,7 +90,7 @@ Cognitive debt compounds faster when AI agents have access to external tools wit
 
 ---
 
-## The minimum viable intervention
+## How do you prevent cognitive debt without slowing AI-assisted development?
 
 You don't need to slow down. You need three lightweight practices that keep velocity while preventing comprehension loss.
 

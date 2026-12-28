@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Why AI Agents Stop After Planning"
+title: "Why AI Agents Stall After Planning: The Execution Readiness Gap"
 date: 2026-12-07
 description: "Three production AI agent failures — thread routing, label precedence, rate limits — all trace to the same missing execution readiness check. With real data from 65 tasks."
 image: /assets/images/autonomous-multi-agent-systems/01-why-your-agent-stops-after-planning/image-hero.webp
@@ -10,6 +10,14 @@ tags: [ai-agents, multi-agent-systems, execution-discipline, lessons-learned]
 permalink: /autonomous-multi-agent-systems/why-your-agent-stops-after-planning/
 read_time: 5
 post_number: 1
+has_faq: true
+faqs:
+  - q: "What is execution readiness in AI agents?"
+    a: "Execution readiness is the state where three conditions are met before an agent acts: success criteria are explicit and testable, the tools required have been validated on the actual task, and a rollback path exists if execution fails. It is distinct from planning — an agent can produce a valid plan without being execution-ready."
+  - q: "Why do AI agents fail mid-task instead of at planning?"
+    a: "Because planning doesn't produce proof that the tools work, confirmation that success is measurable, or a path out when execution fails. The gap between what planning gives you and what execution requires is where agents stop. In 65 tasks run on December 4, 64 resolved autonomously — every one that failed had skipped the execution readiness check."
+  - q: "What are the three most common AI agent execution failures?"
+    a: "Thread routing that fails because success was never defined — the agent changes logic without knowing what correct output looks like. Tool assumption errors — the agent acts on assumptions about how tools behave rather than validating them on the actual task. Bulk operation failures with no rollback path — the agent hits a rate limit or permission error mid-operation with no recovery procedure defined before it started."
 ---
 
 # Why AI Agents Stop After Planning

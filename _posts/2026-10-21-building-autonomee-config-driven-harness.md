@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Autonomee: A Config-Driven AI Agent Harness"
+title: "Autonomee: Building a Config-Driven AI Agent Harness That Ships"
 date: 2026-10-21
 description: "A config-driven AI agent harness that prevents four production failures by design: throw on failure, in-memory inputs, intent-aware loop, and scoped tools."
 image: /assets/images/agentic-harness-an-ai-operating-system/02-building-autonomee-config-driven-harness/image-hero.webp

@@ -62,3 +62,6 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+      - name: Notify IndexNow (Bing/Yandex)
+        run: |
+          curl -s "https://api.indexnow.org/indexnow?url=https%3A%2F%2Fsriharshacr.github.io%2Fblogs%2F&key=${{ secrets.BING_WEBMASTER_KEY }}" || true
