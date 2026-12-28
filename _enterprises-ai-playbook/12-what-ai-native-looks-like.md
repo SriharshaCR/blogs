@@ -10,6 +10,7 @@ audience: "CTOs & All Audiences"
 date: 2026-07-18
 tags: [ai-native, ai-strategy, ai-transformation]
 permalink: /blog/enterprises-ai-playbook/what-ai-native-looks-like/
+redirect_from: [/enterprises-ai-playbook/what-ai-native-looks-like/]
 read_time: 6
 has_faq: true
 faqs:

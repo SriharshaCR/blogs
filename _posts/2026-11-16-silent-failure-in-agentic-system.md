@@ -8,10 +8,9 @@ image_alt: "An overwhelmed PM agent frozen in thought, surrounded by seven disco
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
 tags: [ai-agents, multi-agent-systems, execution-discipline, lessons-learned]
 permalink: /blog/silent-failure-in-agentic-system/
+redirect_from: [/silent-failure-in-agentic-system/]
 read_time: 5
 ---
-
-# When the Agent Goes Silent, Nothing Is Happening
 
 At 12:40 PM, my Project Manager agent sent an update: "4/12 tasks complete. Working silently on remaining tasks..."
 

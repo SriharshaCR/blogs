@@ -8,6 +8,7 @@ image_alt: "Split lab bench showing chaotic vs controlled AI output"
 audience: "AI engineers and technical leads building or evaluating LLM-backed systems"
 tags: [ai-guardrails, llm-security, generative-ai, python, prompt-engineering, prompt-injection]
 permalink: /blog/ai-guardrails-in-action/
+redirect_from: [/ai-guardrails-in-action/]
 read_time: 7
 ---
 

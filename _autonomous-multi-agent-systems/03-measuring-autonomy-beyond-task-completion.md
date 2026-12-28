@@ -8,6 +8,7 @@ image_alt: "Two dashboard gauges side by side — task completion at 100% green,
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
 tags: [ai-agents, multi-agent-systems, ai-metrics, autonomous-agents, production-ai]
 permalink: /blog/autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/
+redirect_from: [/autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/]
 read_time: 5
 post_number: 3
 has_faq: true

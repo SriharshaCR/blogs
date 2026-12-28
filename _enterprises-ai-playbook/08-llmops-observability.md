@@ -10,6 +10,7 @@ audience: "Developers"
 date: 2026-06-26
 tags: [llmops, observability]
 permalink: /blog/enterprises-ai-playbook/llmops-observability/
+redirect_from: [/enterprises-ai-playbook/llmops-observability/]
 read_time: 5
 image: /assets/images/enterprises-ai-playbook/llmops-observability/image-2.webp
 image_alt: "LLMOps Observability — UP vs RIGHT dashboard contrast"

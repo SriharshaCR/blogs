@@ -10,6 +10,7 @@ audience: "Solution Architects"
 date: 2026-05-30
 tags: [ai-readiness, architecture]
 permalink: /blog/enterprises-ai-playbook/ai-readiness-questions/
+redirect_from: [/enterprises-ai-playbook/ai-readiness-questions/]
 read_time: 6
 has_faq: true
 faqs:

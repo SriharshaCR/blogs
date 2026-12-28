@@ -8,6 +8,7 @@ image_alt: "Abstract illustration of two forces pulling in opposite directions f
 audience: "Engineers and developers building with LLM APIs"
 tags: [ai, llm, token-economics, rag, grounding-prompts, ai-cost-optimization, generative-ai, prompt-engineering]
 permalink: /blog/does-grounding-reduce-token-usage/
+redirect_from: [/does-grounding-reduce-token-usage/]
 read_time: 6
 series: ai-token-economics
 series_name: "AI Token Economics"

@@ -8,6 +8,7 @@ image_alt: "Three production failures mapped to the gap between agent planning a
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
 tags: [ai-agents, multi-agent-systems, execution-discipline, lessons-learned]
 permalink: /blog/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/
+redirect_from: [/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/]
 read_time: 5
 post_number: 1
 has_faq: true

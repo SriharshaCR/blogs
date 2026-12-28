@@ -10,6 +10,7 @@ audience: "DevOps & Platform Engineers"
 date: 2026-06-15
 tags: [cicd, agents, platform-engineering]
 permalink: /blog/enterprises-ai-playbook/cicd-for-agents/
+redirect_from: [/enterprises-ai-playbook/cicd-for-agents/]
 read_time: 6
 image: /assets/images/enterprises-ai-playbook/cicd-for-agents/image-2.webp
 image_alt: "Your CI/CD Pipeline Is Not Ready for Agents — deterministic vs behavioral pipeline contrast"

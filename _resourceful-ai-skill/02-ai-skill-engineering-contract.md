@@ -8,6 +8,7 @@ image_alt: "Engineering blueprint of an AI skill showing four contract component
 audience: "AI engineers, platform engineers, and technical leads building or deploying AI skills in production agent workflows"
 tags: [ai-skills, llm-agents, ai-engineering, skill-contracts, agent-security, generative-ai]
 permalink: /blog/ai-skill-engineering-contract/
+redirect_from: [/ai-skill-engineering-contract/]
 read_time: 5
 series: resourceful-ai-skill
 series_name: "The Resourceful AI Skill"

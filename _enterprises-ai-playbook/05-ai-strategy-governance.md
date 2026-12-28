@@ -10,6 +10,7 @@ audience: "CTOs & Decision Makers"
 date: 2026-06-10
 tags: [ai-governance, ai-bom, ai-strategy]
 permalink: /blog/enterprises-ai-playbook/ai-strategy-governance/
+redirect_from: [/enterprises-ai-playbook/ai-strategy-governance/]
 read_time: 5
 image: /assets/images/enterprises-ai-playbook/ai-strategy-governance/image-2.webp
 image_alt: "Building an AI Strategy That Governance Doesn't Kill — AI BOM and governance flow"

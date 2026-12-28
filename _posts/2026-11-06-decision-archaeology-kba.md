@@ -8,10 +8,9 @@ image_alt: "A codebase timeline showing decisions captured vs. decisions lost"
 audience: "Engineering managers, technical leads, support engineers, and onboarding leads on teams with established codebases"
 tags: [ai-engineering, knowledge-management, llm-agents, decision-making, onboarding, kba]
 permalink: /blog/decision-archaeology-kba/
+redirect_from: [/decision-archaeology-kba/]
 read_time: 5
 ---
-
-# Decision Archaeology: Why Decisions Die and How a KBA Fixes That
 
 ---
 

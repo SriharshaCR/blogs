@@ -31,6 +31,20 @@ A 13-post practitioner series on transforming enterprise systems into AI-native 
 - [10 Agents in Production: Spec-Driven Development at Scale](https://sriharshacr.com/blog/enterprises-ai-playbook/spec-driven-development/)
 - [What AI-Native Actually Looks Like — A Working Definition](https://sriharshacr.com/blog/enterprises-ai-playbook/what-ai-native-looks-like/)
 
+## Series: AI Token Economics
+A 3-post series on understanding and optimising LLM token usage in production AI systems.
+
+- [You're Not Buying AI. You're Buying Tokens.](https://sriharshacr.com/blog/you-are-buying-tokens/)
+- [Five Ways to Spend Your Tokens Like They Cost Something](https://sriharshacr.com/blog/five-ways-to-spend-tokens/)
+- [Does Grounding Reduce Token Usage? It Depends.](https://sriharshacr.com/blog/does-grounding-reduce-token-usage/)
+
+## Series: The Resourceful AI Skill
+A 3-post series on engineering AI skills that use context, tools, and tokens efficiently.
+
+- [How Resourceful Is Your AI Skill?](https://sriharshacr.com/blog/how-resourceful-is-your-ai-skill/)
+- [The AI Skill Engineering Contract](https://sriharshacr.com/blog/ai-skill-engineering-contract/)
+- [Measuring What 'Resourceful' Actually Means](https://sriharshacr.com/blog/measuring-resourceful-ai-skill/)
+
 ## Series: Autonomous Multi-Agent Systems
 A 3-post practitioner series on production AI agent execution discipline — execution readiness, confidence gating, and autonomy measurement.
 

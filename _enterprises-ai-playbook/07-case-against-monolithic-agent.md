@@ -10,6 +10,7 @@ audience: "Solution Architects"
 date: 2026-06-21
 tags: [agent-architecture, agents]
 permalink: /blog/enterprises-ai-playbook/case-against-monolithic-agent/
+redirect_from: [/enterprises-ai-playbook/case-against-monolithic-agent/]
 read_time: 6
 image: /assets/images/enterprises-ai-playbook/case-against-monolithic-agent/image-2.webp
 image_alt: "The Case Against the Monolithic Agent — monolith vs pipeline architecture"

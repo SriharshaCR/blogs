@@ -8,6 +8,7 @@ image_alt: "Four failures mapped to missing agentic harness components"
 audience: "Architects, tech leads, and decision-makers evaluating or deploying AI agent systems"
 tags: [ai-agents, agent-scaffolding, agentic-harness, llm-orchestration, ai-architecture, enterprise-ai]
 permalink: /blog/ai-agent-scaffolding-four-failures/
+redirect_from: [/ai-agent-scaffolding-four-failures/]
 read_time: 5
 ---
 
