@@ -10,6 +10,14 @@ tags: [ai-agents, multi-agent-systems, ai-metrics, autonomous-agents, production
 permalink: /autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/
 read_time: 5
 post_number: 3
+has_faq: true
+faqs:
+  - q: "Why is task completion rate a misleading AI autonomy metric?"
+    a: "Because it counts tasks that completed with silent human corrections, escalations that were handled offline, and partial completions — the same as fully autonomous completions. The metric that actually matters is intervention rate: how often the agent required a human to unblock it. A system with 95% task completion and 40% intervention rate is not 95% autonomous."
+  - q: "How do you measure AI agent autonomy accurately?"
+    a: "Using the formula: autonomy = (total tasks − interventions) / total tasks × 100. Interventions are defined as any action the agent could not complete without human input, including mid-task corrections, escalations, and human-initiated retries. By this measure, the system in this post improved from 84% to 98.5% over four weeks — not because task completion changed, but because intervention triggers were systematically removed."
+  - q: "What causes the most AI agent interventions?"
+    a: "Unclear success criteria (45% of interventions) — the agent cannot determine whether it completed the task correctly. Unvalidated tools (25%) — the agent encounters a tool failure it did not anticipate. Missing rollback path (15%) — the agent hits a failure state with no recovery procedure. Novel scenario (10%) — the task type has no historical precedent. Subjective judgment (5%) — the task requires a decision the agent was not designed to make."
 ---
 
 # Measuring AI Agent Autonomy: Why Task Completion Rate Lies to You

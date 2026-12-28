@@ -10,6 +10,21 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: cohere-ai
+Allow: /
+
 User-agent: *
 Allow: /
 Sitemap: https://sriharshacr.github.io/blogs/sitemap.xml

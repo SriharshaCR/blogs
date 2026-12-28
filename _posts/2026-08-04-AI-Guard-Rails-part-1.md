@@ -32,7 +32,7 @@ Most conversations about AI guardrails — and LLM guardrails specifically — s
 
 ---
 
-## AI Guardrails vs No Guardrails: The Same Prompt, Two Very Different Outputs
+## What happens when you deploy AI without guardrails?
 
 Here's a real failure mode, shown plainly.
 
@@ -54,7 +54,7 @@ A refusal is more valuable than a wrong answer. That's the core insight this ent
 
 ---
 
-## Five failure modes — and what they cost
+## What are the most expensive AI system failure modes in production?
 
 These are not edge cases. They are the failure modes that appear most frequently in production AI systems:
 
@@ -76,7 +76,7 @@ The cost of not having guardrails is not hypothetical. When these principles ext
 
 ---
 
-## The five layers that prevent them
+## What control layers prevent AI system failures?
 
 Think of a commercial aircraft. A pilot's skill matters — but modern aircraft don't rely on skill alone. They rely on multiple independent safety systems operating simultaneously. AI systems should work the same way.
 
