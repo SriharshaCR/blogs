@@ -7,7 +7,7 @@ image: /assets/images/ai-skill-poc-colab/image-hero.webp
 image_alt: "Before and after comparison of an AI skill measured across five quality dimensions"
 audience: "AI engineers, platform engineers, and technical leads building or deploying AI skills in production agent workflows"
 tags: [ai-skills, llm-agents, ai-engineering, skill-measurement, colab, generative-ai]
-permalink: /measuring-resourceful-ai-skill/
+permalink: /blog/measuring-resourceful-ai-skill/
 read_time: 5
 series: resourceful-ai-skill
 series_name: "The Resourceful AI Skill"
@@ -28,7 +28,7 @@ series_total: 3
 
 ---
 
-Parts [1](/blogs/how-resourceful-is-your-ai-skill/#where-most-skills-actually-land) and [2](/blogs/ai-skill-engineering-contract/#what-no-contract-actually-means-at-runtime) made the argument. This post is the proof.
+Parts [1](/blog/how-resourceful-is-your-ai-skill/#where-most-skills-actually-land) and [2](/blog/ai-skill-engineering-contract/#what-no-contract-actually-means-at-runtime) made the argument. This post is the proof.
 
 The Colab notebook below takes a skill with no contract — call it a Level 0 skill — measures it against five operational dimensions, applies the engineering contract from Part 2, and measures again. The delta is the answer to the question: what is "resourceful" actually worth?
 
@@ -36,9 +36,9 @@ The Colab notebook below takes a skill with no contract — call it a Level 0 sk
 
 | Notebook | Skill | Primary gaps demonstrated |
 |---|---|---|
-| [**Profile Bio →**](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/how-resourceful-is-your-ai-skill/03-hands-on/01_profile_bio_before_after.ipynb) | `profile-bio` | Token budget, data handling policy, regression stability |
-| [**Sprint Changelog →**](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/how-resourceful-is-your-ai-skill/03-hands-on/02_sprint_changelog_before_after.ipynb) | `sprint-changelog-generator` | Input filter (−37% tokens), output schema, audience contract |
-| [**Dependency Risk →**](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/how-resourceful-is-your-ai-skill/03-hands-on/03_dependency_risk_before_after.ipynb) | `dependency-update-risk-assessor` | Routing filter (−37% invocations), enum output constraint, regression suite |
+| [**Profile Bio →**](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/how-resourceful-is-your-ai-skill/03-hands-on/01_profile_bio_before_after.ipynb) | `profile-bio` | Token budget, data handling policy, regression stability |
+| [**Sprint Changelog →**](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/how-resourceful-is-your-ai-skill/03-hands-on/02_sprint_changelog_before_after.ipynb) | `sprint-changelog-generator` | Input filter (−37% tokens), output schema, audience contract |
+| [**Dependency Risk →**](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/how-resourceful-is-your-ai-skill/03-hands-on/03_dependency_risk_before_after.ipynb) | `dependency-update-risk-assessor` | Routing filter (−37% invocations), enum output constraint, regression suite |
 
 The post below walks through the `profile-bio` analysis in detail. Each notebook follows the same five-dimension frame and links to the others.
 
@@ -89,7 +89,7 @@ The same methodology applies to any skill. The five runner-up candidates — and
 
 **What we measure:** Data classification of what the skill reads, writes, and forwards — with a focus on what gets persisted to disk and under what policy.
 
-**Why it matters:** A skill that writes user data to disk without a declared schema, TTL, or access restriction is an unacknowledged security surface in any multi-skill workflow. The gap isn't intentional — it just was never stated. These are the same class of vulnerabilities that [AI guardrail frameworks exist to close at the system level](/blogs/ai-guardrails-what-can-go-wrong/#the-five-layers-that-prevent-them).
+**Why it matters:** A skill that writes user data to disk without a declared schema, TTL, or access restriction is an unacknowledged security surface in any multi-skill workflow. The gap isn't intentional — it just was never stated. These are the same class of vulnerabilities that [AI guardrail frameworks exist to close at the system level](/blog/ai-guardrails-what-can-go-wrong/#the-five-layers-that-prevent-them).
 
 **What the notebook shows:** `profile-bio` writes a `profile-brief.md` containing name, core beliefs, CTA, and links. The notebook shows the before state (untyped dict, no policy) against a typed dataclass with per-field sensitivity labels (PUBLIC / PRIVATE), a 30-day TTL, and an explicit no-forwarding rule. The change requires no API calls — it is a contract declaration. The gap closes by stating what was previously implicit.
 

@@ -9,7 +9,7 @@ series_total: 13
 audience: "Developers"
 date: 2026-06-26
 tags: [llmops, observability]
-permalink: /enterprises-ai-playbook/llmops-observability/
+permalink: /blog/enterprises-ai-playbook/llmops-observability/
 read_time: 5
 image: /assets/images/enterprises-ai-playbook/llmops-observability/image-2.webp
 image_alt: "LLMOps Observability — UP vs RIGHT dashboard contrast"
@@ -56,7 +56,7 @@ This is the difference between knowing your agent said something wrong and knowi
 
 OpenTelemetry-compatible tracing — with spans for each agent step, each tool call, and each model invocation — is the minimum viable structure. Store the intermediate states, not just the terminal output.
 
-Tracing also needs to extend to the protocol boundary. If an injected instruction in retrieved content tricks an agent into abusing a tool call, your traces need to surface that — not just log that a tool was invoked. [Prompt Injection, MCP, and the Trust Boundary Problem](/blogs/enterprises-ai-playbook/prompt-injection-mcp/#the-attack-doesnt-come-from-users-it-comes-from-the-data-your-agent-retrieves) covers how to design for that class of failure before it reaches production.
+Tracing also needs to extend to the protocol boundary. If an injected instruction in retrieved content tricks an agent into abusing a tool call, your traces need to surface that — not just log that a tool was invoked. [Prompt Injection, MCP, and the Trust Boundary Problem](/blog/enterprises-ai-playbook/prompt-injection-mcp/#the-attack-doesnt-come-from-users-it-comes-from-the-data-your-agent-retrieves) covers how to design for that class of failure before it reaches production.
 
 ### 2. Cost attribution
 
@@ -187,7 +187,7 @@ When you have these four patterns in place, incidents look different. Instead of
 
 Observability is the difference between reacting to failures and finding them yourself. In production AI systems, that gap is measured in user trust.
 
-Capturing execution traces helps debug behavior — but there's a harder problem underneath: when developers stop understanding the AI-generated code they're shipping, no trace can reconstruct that lost comprehension. [The Cognitive Debt Crisis in AI-Augmented Codebases](/blogs/enterprises-ai-playbook/cognitive-debt-crisis/#technical-debt-vs-cognitive-debt-not-the-same-thing) covers the accumulation mechanism and what the minimum viable intervention looks like.
+Capturing execution traces helps debug behavior — but there's a harder problem underneath: when developers stop understanding the AI-generated code they're shipping, no trace can reconstruct that lost comprehension. [The Cognitive Debt Crisis in AI-Augmented Codebases](/blog/enterprises-ai-playbook/cognitive-debt-crisis/#technical-debt-vs-cognitive-debt-not-the-same-thing) covers the accumulation mechanism and what the minimum viable intervention looks like.
 
 ---
 

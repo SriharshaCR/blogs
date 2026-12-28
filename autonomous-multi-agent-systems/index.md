@@ -6,5 +6,5 @@ collection: autonomous-multi-agent-systems
 total_posts: 3
 date: 2026-12-12
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
-permalink: /autonomous-multi-agent-systems/
+permalink: /blog/autonomous-multi-agent-systems/
 ---

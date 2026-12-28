@@ -4,7 +4,7 @@ title: "Free LLM APIs for Python Notebooks: Groq and HuggingFace Setup"
 date: 2026-11-06
 description: "Set up Groq or HuggingFace Inference in a Colab notebook in under 5 minutes. OpenAI-compatible — switch providers by changing one variable. No credit card required."
 tags: [groq, huggingface, llm, free-api, python, colab, openai-compatible]
-permalink: /guides/llm-free-apis/
+permalink: /blog/guides/llm-free-apis/
 ---
 
 > **Last verified:** November 2026. Provider UIs and free tier limits change — if steps differ from what you see, the official docs linked in each section are the source of truth.
@@ -203,10 +203,10 @@ These notebooks use the one-variable swap pattern above. You can run them on the
 
 | Notebook | Post | What it does |
 |---|---|---|
-| [Counsellor POC](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/decision-archaeology-kba/counsellor_poc.ipynb) | [Decision Archaeology](/blogs/decision-archaeology-kba/#personal-proof-meet-counsellor) | Memory analysis with structured JSON output |
-| [Counsellor in Action](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/decision-archaeology-kba/counsellor_in_action.ipynb) | [Decision Archaeology](/blogs/decision-archaeology-kba/#personal-proof-meet-counsellor) | Same story with real GitHub Laws + real Issue creation |
-| [Autonomee Harness Demo](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/agentic-harness-an-ai-operating-system/02-building-autonomee-config-driven-harness/autonomee_harness_demo.ipynb) | [Config-Driven Harness](/blogs/building-autonomee-config-driven-harness/#what-autonomee-is) | Agent pipeline with and without a harness |
-| [AI Guardrails in Action](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/AI-Guard-Rails/part-2-guardrails-in-action.ipynb) | [AI Guardrails](/blogs/ai-guardrails-in-action/#experiment-1-toxic-prompt-handling) | Four live before/after guardrail experiments |
+| [Counsellor POC](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/decision-archaeology-kba/counsellor_poc.ipynb) | [Decision Archaeology](/blog/decision-archaeology-kba/#personal-proof-meet-counsellor) | Memory analysis with structured JSON output |
+| [Counsellor in Action](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/decision-archaeology-kba/counsellor_in_action.ipynb) | [Decision Archaeology](/blog/decision-archaeology-kba/#personal-proof-meet-counsellor) | Same story with real GitHub Laws + real Issue creation |
+| [Autonomee Harness Demo](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/agentic-harness-an-ai-operating-system/02-building-autonomee-config-driven-harness/autonomee_harness_demo.ipynb) | [Config-Driven Harness](/blog/building-autonomee-config-driven-harness/#what-autonomee-is) | Agent pipeline with and without a harness |
+| [AI Guardrails in Action](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/AI-Guard-Rails/part-2-guardrails-in-action.ipynb) | [AI Guardrails](/blog/ai-guardrails-in-action/#experiment-1-toxic-prompt-handling) | Four live before/after guardrail experiments |
 
 All notebooks follow the `🔌 SWAP` convention — the LLM config cell points here.
 

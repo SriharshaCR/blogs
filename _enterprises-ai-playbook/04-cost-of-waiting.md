@@ -9,7 +9,7 @@ series_total: 13
 audience: "Engineering Managers & Product Owners"
 date: 2026-06-04
 tags: [ai-strategy, engineering-leadership]
-permalink: /enterprises-ai-playbook/cost-of-waiting/
+permalink: /blog/enterprises-ai-playbook/cost-of-waiting/
 read_time: 5
 image: /assets/images/enterprises-ai-playbook/cost-of-waiting/image-2.webp
 image_alt: "The AI Debt You're Accumulating Every Sprint You Wait — three compounding liabilities"
@@ -58,7 +58,7 @@ The gap between "teams actively building with AI" and "teams planning to build w
 
 This one rarely shows up in budget conversations. It should.
 
-One of the most dangerous hidden costs here is developer comprehension drift — the gap between code that runs and code the team can actually reason about. That gap widens every sprint AI-generated code ships without genuine understanding behind it. [The Cognitive Debt Crisis in AI-Augmented Codebases](/blogs/enterprises-ai-playbook/cognitive-debt-crisis/#technical-debt-vs-cognitive-debt-not-the-same-thing) breaks down exactly how that mechanism works.
+One of the most dangerous hidden costs here is developer comprehension drift — the gap between code that runs and code the team can actually reason about. That gap widens every sprint AI-generated code ships without genuine understanding behind it. [The Cognitive Debt Crisis in AI-Augmented Codebases](/blog/enterprises-ai-playbook/cognitive-debt-crisis/#technical-debt-vs-cognitive-debt-not-the-same-thing) breaks down exactly how that mechanism works.
 
 ---
 
@@ -100,7 +100,7 @@ Walk through those three questions with your team before the next budget convers
 
 That's the conversation worth having.
 
-When you're ready to move from waiting to building — especially if you're managing a growing fleet of AI workflows — [When You Have 10 Agents in Production: Spec-Driven Development at Scale](/blogs/enterprises-ai-playbook/spec-driven-development/#stop-asking-does-each-agent-work-start-asking-does-the-system-still-do-what-i-designed) shows how to keep engineering velocity compounding rather than accumulating into a new form of debt.
+When you're ready to move from waiting to building — especially if you're managing a growing fleet of AI workflows — [When You Have 10 Agents in Production: Spec-Driven Development at Scale](/blog/enterprises-ai-playbook/spec-driven-development/#stop-asking-does-each-agent-work-start-asking-does-the-system-still-do-what-i-designed) shows how to keep engineering velocity compounding rather than accumulating into a new form of debt.
 
 ---
 

@@ -7,7 +7,7 @@ image: /assets/images/ai-token-economics/02-five-ways-to-spend-tokens/image-hero
 image_alt: "Abstract illustration of five converging paths representing distinct AI prompting strategies"
 audience: "Engineers, developers, and tech-adjacent professionals building with or using LLM APIs"
 tags: [ai, llm, token-economics, prompt-optimization, ai-cost-optimization, generative-ai, prompt-engineering]
-permalink: /five-ways-to-spend-tokens/
+permalink: /blog/five-ways-to-spend-tokens/
 read_time: 6
 series: ai-token-economics
 series_name: "AI Token Economics"
@@ -17,7 +17,7 @@ series_total: 3
 
 # Five Ways to Spend Your Tokens Like They Cost Something
 
-*Part 2 of the AI and Token Economics series. If you haven't read [Part 1 — You're Not Buying AI. You're Buying Tokens](/blogs/you-are-buying-tokens/#the-ai-economy-in-three-layers) — start there. It builds the mental model this post assumes.*
+*Part 2 of the AI and Token Economics series. If you haven't read [Part 1 — You're Not Buying AI. You're Buying Tokens](/blog/you-are-buying-tokens/#the-ai-economy-in-three-layers) — start there. It builds the mental model this post assumes.*
 
 *These techniques are most valuable when you pay for API usage, operate at scale, or care about latency. On a flat-rate consumer subscription, the bigger wins are focus, less drift, and sharper answers — not a lower bill.*
 
@@ -32,7 +32,7 @@ series_total: 3
 
 Two tools to run alongside this post — both free, no API key needed.
 
-**For counting tokens:** Open the [token counter notebook](https://colab.research.google.com/github/SriharshaCR/blogs/blob/main/assets/notebooks/ai-token-economics/02-five-ways-to-spend-tokens/counting_tokens.ipynb) and run it on a few of your own prompts — no API key needed.
+**For counting tokens:** Open the [token counter notebook](https://colab.research.google.com/github/SriharshaCR/blog/blob/main/assets/notebooks/ai-token-economics/02-five-ways-to-spend-tokens/counting_tokens.ipynb) and run it on a few of your own prompts — no API key needed.
 
 The result often reveals that the biggest opportunity isn't making the question shorter — it's preventing an unnecessarily long response. Token counts vary by model and tokenizer; the notebook uses GPT-4o encoding as a reference estimate.
 
@@ -129,7 +129,7 @@ The trap most teams fall into when measuring generative AI costs: tracking how m
 
 The right question: **how much value was produced per token?**
 
-10,000 tokens that saved 4 hours of engineering work is excellent AI ROI. 50,000 tokens that generated a document nobody read is waste. Note that **prompt caching** — supported by Anthropic, OpenAI, and Google — lets you store frequently-reused context (system prompts, document chunks, few-shot examples) at a fraction of normal input cost. Cache reads can be as cheap as 10% of the standard rate, though exact discounts, cache-write costs, TTLs, and storage charges vary by provider and model. In production systems where large stable prefixes repeat across thousands of calls, the savings can be substantial. In systems dominated by unique inputs or long outputs, the impact is more modest. Focus AI spend where it creates leverage — design decisions, learning acceleration, architecture reviews — not on repeated reformats or broad questions you could have narrowed with one more second of thought. The same principle applies beyond cost: as I wrote in [AI Eliminates One Kind of Monotony](/blogs/business-monotony/#co-pilot-not-autopilot), what matters isn't the hours AI saves you — it's what you do with the space it creates.
+10,000 tokens that saved 4 hours of engineering work is excellent AI ROI. 50,000 tokens that generated a document nobody read is waste. Note that **prompt caching** — supported by Anthropic, OpenAI, and Google — lets you store frequently-reused context (system prompts, document chunks, few-shot examples) at a fraction of normal input cost. Cache reads can be as cheap as 10% of the standard rate, though exact discounts, cache-write costs, TTLs, and storage charges vary by provider and model. In production systems where large stable prefixes repeat across thousands of calls, the savings can be substantial. In systems dominated by unique inputs or long outputs, the impact is more modest. Focus AI spend where it creates leverage — design decisions, learning acceleration, architecture reviews — not on repeated reformats or broad questions you could have narrowed with one more second of thought. The same principle applies beyond cost: as I wrote in [AI Eliminates One Kind of Monotony](/blog/business-monotony/#co-pilot-not-autopilot), what matters isn't the hours AI saves you — it's what you do with the space it creates.
 
 ---
 
