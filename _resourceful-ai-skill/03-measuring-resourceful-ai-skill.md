@@ -8,6 +8,7 @@ image_alt: "Before and after comparison of an AI skill measured across five qual
 audience: "AI engineers, platform engineers, and technical leads building or deploying AI skills in production agent workflows"
 tags: [ai-skills, llm-agents, ai-engineering, skill-measurement, colab, generative-ai]
 permalink: /blog/measuring-resourceful-ai-skill/
+redirect_from: [/measuring-resourceful-ai-skill/]
 read_time: 5
 series: resourceful-ai-skill
 series_name: "The Resourceful AI Skill"

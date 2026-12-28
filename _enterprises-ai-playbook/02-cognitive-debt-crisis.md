@@ -10,6 +10,7 @@ audience: "Developers"
 date: 2026-05-24
 tags: [cognitive-debt, ai-engineering, code-quality]
 permalink: /blog/enterprises-ai-playbook/cognitive-debt-crisis/
+redirect_from: [/enterprises-ai-playbook/cognitive-debt-crisis/]
 read_time: 5
 image: /assets/images/enterprises-ai-playbook/cognitive-debt-crisis/image-2.webp
 image_alt: "The Cognitive Debt Crisis in AI-Augmented Codebases"

@@ -10,6 +10,7 @@ audience: "DevOps & Platform Engineers"
 date: 2026-07-02
 tags: [deployment, architecture, platform-engineering]
 permalink: /blog/enterprises-ai-playbook/cloud-onprem-edge/
+redirect_from: [/enterprises-ai-playbook/cloud-onprem-edge/]
 read_time: 5
 image: /assets/images/enterprises-ai-playbook/cloud-onprem-edge/image-2.webp
 image_alt: "Cloud, On-Prem, or Edge — AI workload deployment decision framework"

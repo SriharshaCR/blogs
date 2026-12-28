@@ -8,6 +8,7 @@ image_alt: "Abstract illustration of five converging paths representing distinct
 audience: "Engineers, developers, and tech-adjacent professionals building with or using LLM APIs"
 tags: [ai, llm, token-economics, prompt-optimization, ai-cost-optimization, generative-ai, prompt-engineering]
 permalink: /blog/five-ways-to-spend-tokens/
+redirect_from: [/five-ways-to-spend-tokens/]
 read_time: 6
 series: ai-token-economics
 series_name: "AI Token Economics"

@@ -8,6 +8,7 @@ image_alt: "AI skill maturity model showing four levels from Prompt Snippet to G
 audience: "AI engineers, platform engineers, and technical leads building or consuming AI skills in production workflows"
 tags: [ai-skills, llm-agents, ai-engineering, agent-maturity, skill-quality, generative-ai]
 permalink: /blog/how-resourceful-is-your-ai-skill/
+redirect_from: [/how-resourceful-is-your-ai-skill/]
 read_time: 4
 series: resourceful-ai-skill
 series_name: "The Resourceful AI Skill"

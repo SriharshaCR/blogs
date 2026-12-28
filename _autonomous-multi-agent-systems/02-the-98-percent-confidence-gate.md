@@ -8,6 +8,7 @@ image_alt: "A gate mechanism showing the 98% execution confidence threshold rout
 audience: "Engineers and tech leads building or evaluating production AI agent systems"
 tags: [ai-agents, multi-agent-systems, hitl, confidence-scoring, autonomous-agents]
 permalink: /blog/autonomous-multi-agent-systems/the-98-percent-confidence-gate/
+redirect_from: [/autonomous-multi-agent-systems/the-98-percent-confidence-gate/]
 read_time: 6
 post_number: 2
 has_faq: true

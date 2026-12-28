@@ -10,6 +10,7 @@ audience: "Engineering Managers & Product Owners"
 date: 2026-06-04
 tags: [ai-strategy, engineering-leadership]
 permalink: /blog/enterprises-ai-playbook/cost-of-waiting/
+redirect_from: [/enterprises-ai-playbook/cost-of-waiting/]
 read_time: 5
 image: /assets/images/enterprises-ai-playbook/cost-of-waiting/image-2.webp
 image_alt: "The AI Debt You're Accumulating Every Sprint You Wait — three compounding liabilities"

@@ -8,6 +8,7 @@ image_alt: "Five-layer AI guardrail control system illustration"
 audience: "CTOs, engineering managers, and students deploying or evaluating AI systems"
 tags: [ai-guardrails, llm-guardrails, enterprise-ai, ai-governance, llm, ai-reliability]
 permalink: /blog/ai-guardrails-what-can-go-wrong/
+redirect_from: [/ai-guardrails-what-can-go-wrong/]
 read_time: 6
 has_faq: true
 faqs:

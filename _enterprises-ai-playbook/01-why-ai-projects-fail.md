@@ -10,6 +10,7 @@ audience: "CTOs & Decision Makers"
 date: 2026-05-19
 tags: [enterprise-ai, data-architecture]
 permalink: /blog/enterprises-ai-playbook/why-ai-projects-fail/
+redirect_from: [/enterprises-ai-playbook/why-ai-projects-fail/]
 read_time: 4
 has_faq: true
 faqs:

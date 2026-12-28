@@ -89,6 +89,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-redirect-from
 
 # GA4 — add your Measurement ID here
 google_analytics: "GTM-5Q5FCKLS"

@@ -8,6 +8,7 @@ image_alt: "Config-driven agent harness: three agents in sequence, each with sco
 audience: "Architects, tech leads, and developers building or evaluating multi-agent pipelines"
 tags: [ai-agents, agent-scaffolding, agentic-harness, llm-orchestration, ai-architecture, config-driven, enterprise-ai]
 permalink: /blog/building-autonomee-config-driven-harness/
+redirect_from: [/building-autonomee-config-driven-harness/]
 read_time: 6
 ---
 

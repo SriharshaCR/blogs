@@ -5,6 +5,7 @@ date: 2026-11-06
 description: "Create a private GitHub repo and a repo-scoped fine-grained PAT with minimal permissions. Add it to Colab Secrets. Setup takes under 5 minutes."
 tags: [github, pat, colab, security, notebooks, python]
 permalink: /blog/guides/github-pat-setup/
+redirect_from: [/guides/github-pat-setup/]
 ---
 
 > **Last verified:** November 2026. GitHub's token UI changes periodically — if steps differ from what you see, use the official reference linked at the bottom of this guide.

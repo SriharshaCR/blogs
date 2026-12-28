@@ -5,6 +5,7 @@ date: 2026-11-06
 description: "Set up Groq or HuggingFace Inference in a Colab notebook in under 5 minutes. OpenAI-compatible — switch providers by changing one variable. No credit card required."
 tags: [groq, huggingface, llm, free-api, python, colab, openai-compatible]
 permalink: /blog/guides/llm-free-apis/
+redirect_from: [/guides/llm-free-apis/]
 ---
 
 > **Last verified:** November 2026. Provider UIs and free tier limits change — if steps differ from what you see, the official docs linked in each section are the source of truth.

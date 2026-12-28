@@ -10,6 +10,7 @@ audience: "Developers"
 date: 2026-07-07
 tags: [security, agents, mcp]
 permalink: /blog/enterprises-ai-playbook/prompt-injection-mcp/
+redirect_from: [/enterprises-ai-playbook/prompt-injection-mcp/]
 read_time: 6
 image: /assets/images/enterprises-ai-playbook/prompt-injection-mcp/image-2.webp
 image_alt: "Prompt Injection and MCP Trust Boundary — indirect injection attack chain"

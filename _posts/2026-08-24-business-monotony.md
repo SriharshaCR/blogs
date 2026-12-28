@@ -8,6 +8,7 @@ image_alt: "Split illustration: overwhelming mechanical work on the left, cleare
 audience: "Business professionals, managers, and individual contributors navigating AI adoption"
 tags: [ai, generative-ai, ai-strategy, future-of-work, ai-competitive-advantage, ai-homogenization]
 permalink: /blog/business-monotony/
+redirect_from: [/business-monotony/]
 read_time: 4
 ---
 

@@ -57,7 +57,7 @@
   "isPartOf": {
     "@type": "CreativeWorkSeries",
     "name": "{{ page.series_name | escape }}",
-    "url": "{{ site.url }}{{ site.baseurl }}/{{ page.series }}/"
+    "url": "{{ site.url }}/blog/{{ page.series }}/"
   }{% endif %}
 }
 </script>
@@ -78,7 +78,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "{{ page.series_name | escape }}",
-      "item": "{{ site.url }}{{ site.baseurl }}/{{ page.series }}/"
+      "item": "{{ site.url }}/blog/{{ page.series }}/"
     },
     {
       "@type": "ListItem",
@@ -89,6 +89,12 @@
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Blog",
+      "item": "{{ site.url }}/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "{{ page.title | escape }}",
       "item": "{{ page.url | absolute_url }}"
     }{% endif %}
@@ -117,6 +123,29 @@
 {% endif %}
 {% endif %}
 
+<!-- Structured Data: WebSite -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Connecting Dots",
+  "url": "{{ site.url }}/blog/",
+  "description": "{{ site.description }}",
+  "author": {
+    "@type": "Person",
+    "name": "{{ site.author_fullname }}"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "{{ site.url }}/search/?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
 <!-- Structured Data: Person (site-wide author entity) -->
 <script type="application/ld+json">
 {
@@ -131,6 +160,9 @@
   ]
 }
 </script>
+
+<!-- RSS Autodiscovery -->
+<link rel="alternate" type="application/rss+xml" title="Connecting Dots" href="{{ '/feed.xml' | absolute_url }}">
 
 <!-- Favicon -->
 <link rel="icon" href="{{ '/assets/images/connecting-dots-icon.ico' | relative_url }}" type="image/x-icon">

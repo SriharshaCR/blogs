@@ -10,6 +10,7 @@ audience: "Engineering Managers & Product Owners"
 date: 2026-07-13
 tags: [agents, testing, engineering-leadership]
 permalink: /blog/enterprises-ai-playbook/spec-driven-development/
+redirect_from: [/enterprises-ai-playbook/spec-driven-development/]
 read_time: 5
 image: /assets/images/enterprises-ai-playbook/spec-driven-development/image-2.webp
 image_alt: "Spec-Driven Development at Scale — multi-agent pipeline with system-level contract boundaries"

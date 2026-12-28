@@ -8,6 +8,7 @@ image_alt: "Abstract factory-and-currency illustration representing AI inference
 audience: "Engineers, developers, and tech-adjacent professionals who use or build with LLM APIs"
 tags: [ai, llm, token-economics, ai-cost-optimization, llm-pricing, generative-ai, ai-inference]
 permalink: /blog/you-are-buying-tokens/
+redirect_from: [/you-are-buying-tokens/]
 read_time: 4
 series: ai-token-economics
 series_name: "AI Token Economics"
