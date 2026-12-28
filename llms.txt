@@ -5,52 +5,90 @@
 Harsha — Cloud Native Developer and AI Engineer. About: https://sriharshacr.com/
 
 ## Standalone Posts
-- [AI Without Guardrails: 5 Failure Modes Every Team Hits First](https://sriharshacr.com/blog/ai-guardrails-what-can-go-wrong/)
-- [AI Guardrails in Action: 4 Experiments You Can Run](https://sriharshacr.com/blog/ai-guardrails-in-action/)
-- [When AI Does the Homework: What Happens to Human Creativity?](https://sriharshacr.com/blog/when-ai-does-your-homework/)
-- [AI Eliminates One Kind of Monotony — and Quietly Introduces Another](https://sriharshacr.com/blog/business-monotony/)
-- [AI Agent Scaffolding: Four Failures and What Prevents Them](https://sriharshacr.com/blog/ai-agent-scaffolding-four-failures/)
-- [Autonomee: Building a Config-Driven AI Agent Harness That Ships](https://sriharshacr.com/blog/building-autonomee-config-driven-harness/)
-- [Decision Archaeology: Why Decisions Die and How a KBA Fixes That](https://sriharshacr.com/blog/decision-archaeology-kba/)
-- [AI Agent Silent Failure: What Happens When Nothing Happens](https://sriharshacr.com/blog/silent-failure-in-agentic-system/)
+- [When AI Does the Homework: What Happens to Human Creativity?](https://sriharshacr.com/blog/when-ai-does-your-homework/) (2026-07-29)
+  Generative AI in education isn't just a cheating problem — it's a thinking problem. Here's what's actually at stake for student learning.
+- [AI Without Guardrails: 5 Failure Modes Every Team Hits First](https://sriharshacr.com/blog/ai-guardrails-what-can-go-wrong/) (2026-08-04)
+  AI guardrails aren't restrictions — they're reliability engineering. Learn the 5 failure modes and 5 control layers every AI deployment needs.
+- [AI Guardrails in Action: 4 Experiments You Can Run](https://sriharshacr.com/blog/ai-guardrails-in-action/) (2026-08-04)
+  See AI guardrails in action: 4 before/after experiments with real system prompts, plus the open-source production tools engineers actually use.
+- [AI Eliminates One Kind of Monotony — and Quietly Introduces Another](https://sriharshacr.com/blog/business-monotony/) (2026-08-24)
+  AI homogenization is the quiet risk in every AI productivity win. Same tools, same outputs, same strategy. Here's what actually becomes scarce.
+- [AI Agent Scaffolding: Four Failures and What Prevents Them](https://sriharshacr.com/blog/ai-agent-scaffolding-four-failures/) (2026-10-21)
+  AI agent scaffolding — the agentic harness — determines whether your agents are reliable. Four real failures and the components that prevent them.
+- [Autonomee: Building a Config-Driven AI Agent Harness That Ships](https://sriharshacr.com/blog/building-autonomee-config-driven-harness/) (2026-10-21)
+  A config-driven AI agent harness that prevents four production failures by design: throw on failure, in-memory inputs, intent-aware loop, and scoped tools.
+- [Decision Archaeology: Why Decisions Die and How a KBA Fixes That](https://sriharshacr.com/blog/decision-archaeology-kba/) (2026-11-06)
+  Your codebase captures what was built — never why. Decision archaeology failures cost teams more than missing docs. An LLM-curated KBA fixes that.
+- [AI Agent Silent Failure: What Happens When Nothing Happens](https://sriharshacr.com/blog/silent-failure-in-agentic-system/) (2026-11-16)
+  Why AI agent silent failure happens on multi-hour tasks — and the one structural rule (decompose at hour 1, not hour 8) that prevents it.
 
 ## Series: The Enterprise AI Playbook
 A 13-post practitioner series on transforming enterprise systems into AI-native operations.
 
-- [The Enterprise AI Playbook: From Legacy Systems to AI-Native](https://sriharshacr.com/blog/enterprises-ai-playbook/series-introduction/)
-- [Why Enterprise AI Projects Keep Failing — It's Not the Models](https://sriharshacr.com/blog/enterprises-ai-playbook/why-ai-projects-fail/)
-- [The Cognitive Debt Crisis in AI-Augmented Codebases](https://sriharshacr.com/blog/enterprises-ai-playbook/cognitive-debt-crisis/)
-- [5 Questions That Reveal Whether Your System Is Ready for AI](https://sriharshacr.com/blog/enterprises-ai-playbook/ai-readiness-questions/)
-- [The AI Debt You're Accumulating Every Sprint You Wait](https://sriharshacr.com/blog/enterprises-ai-playbook/cost-of-waiting/)
-- [Building an AI Strategy That Governance Doesn't Kill](https://sriharshacr.com/blog/enterprises-ai-playbook/ai-strategy-governance/)
-- [CI/CD for AI Agents: 5 Pipeline Gaps to Close Before Launch](https://sriharshacr.com/blog/enterprises-ai-playbook/cicd-for-agents/)
-- [Why Monolithic Agents Fail: The Case for Multi-Agent Design](https://sriharshacr.com/blog/enterprises-ai-playbook/case-against-monolithic-agent/)
-- [LLMOps in Practice: Observability That Doesn't Lie to You](https://sriharshacr.com/blog/enterprises-ai-playbook/llmops-observability/)
-- [Cloud, On-Prem, or Edge: How to Choose for AI Workloads](https://sriharshacr.com/blog/enterprises-ai-playbook/cloud-onprem-edge/)
-- [Prompt Injection, MCP, and the Trust Boundary Problem](https://sriharshacr.com/blog/enterprises-ai-playbook/prompt-injection-mcp/)
-- [10 Agents in Production: Spec-Driven Development at Scale](https://sriharshacr.com/blog/enterprises-ai-playbook/spec-driven-development/)
-- [What AI-Native Actually Looks Like — A Working Definition](https://sriharshacr.com/blog/enterprises-ai-playbook/what-ai-native-looks-like/)
+- [The Enterprise AI Playbook: From Legacy Systems to AI-Native](https://sriharshacr.com/blog/enterprises-ai-playbook/series-introduction/) (2026-05-13)
+  A practitioner-led series on transforming enterprise systems into AI-native operations — from diagnosing what's broken to defining what done looks like.
+- [Why Enterprise AI Projects Keep Failing — It's Not the Models](https://sriharshacr.com/blog/enterprises-ai-playbook/why-ai-projects-fail/) (2026-05-19)
+  Most enterprise AI initiatives stall not because the model is bad, but because the data it needs was never designed to be asked questions. Here's why.
+- [The Cognitive Debt Crisis in AI-Augmented Codebases](https://sriharshacr.com/blog/enterprises-ai-playbook/cognitive-debt-crisis/) (2026-05-24)
+  Technical debt is future work owed. Cognitive debt is current comprehension, already lost — and it doesn't show up in your linter or coverage report.
+- [5 Questions That Reveal Whether Your System Is Ready for AI](https://sriharshacr.com/blog/enterprises-ai-playbook/ai-readiness-questions/) (2026-05-30)
+  A diagnostic framework for architects — five structural questions that surface where AI will accelerate your system and where it will collapse it.
+- [The AI Debt You're Accumulating Every Sprint You Wait](https://sriharshacr.com/blog/enterprises-ai-playbook/cost-of-waiting/) (2026-06-04)
+  Deferring AI readiness creates three compounding liabilities — technical, organizational, and competitive — that most deferral arguments never account for.
+- [Building an AI Strategy That Governance Doesn't Kill](https://sriharshacr.com/blog/enterprises-ai-playbook/ai-strategy-governance/) (2026-06-10)
+  Speed versus governance isn't a tension to manage — it's an architecture problem to solve. Introducing the AI Bill of Materials and multi-model strategy.
+- [CI/CD for AI Agents: 5 Pipeline Gaps to Close Before Launch](https://sriharshacr.com/blog/enterprises-ai-playbook/cicd-for-agents/) (2026-06-15)
+  Testing non-deterministic AI agents in CI/CD exposes five gaps your pipeline wasn't built for. Here's what to close before agents reach production.
+- [Why Monolithic Agents Fail: The Case for Multi-Agent Design](https://sriharshacr.com/blog/enterprises-ai-playbook/case-against-monolithic-agent/) (2026-06-21)
+  Single agent vs multi-agent architecture in enterprise systems: the monolith fails the same way it always did — just faster, because agent errors compound.
+- [LLMOps in Practice: Observability That Doesn't Lie to You](https://sriharshacr.com/blog/enterprises-ai-playbook/llmops-observability/) (2026-06-26)
+  LLMOps observability patterns for production AI: four instrumentation approaches that tell you if the system is right — not just whether it's running.
+- [Cloud, On-Prem, or Edge: How to Choose for AI Workloads](https://sriharshacr.com/blog/enterprises-ai-playbook/cloud-onprem-edge/) (2026-07-02)
+  Cost is the wrong frame for AI workload deployment. Three variables actually decide: data gravity, inference latency, and compliance surface area.
+- [Prompt Injection, MCP, and the Trust Boundary Problem](https://sriharshacr.com/blog/enterprises-ai-playbook/prompt-injection-mcp/) (2026-07-07)
+  MCP standardizes tool connections — and attack surfaces. Enterprise prompt injection via MCP starts with retrieved data. Trust boundaries as code, not policy.
+- [10 Agents in Production: Spec-Driven Development at Scale](https://sriharshacr.com/blog/enterprises-ai-playbook/spec-driven-development/) (2026-07-13)
+  Scaling AI agents in production with spec-driven development: stop asking 'does each agent work?' and start asking 'does the system still do what I designed?'
+- [What AI-Native Actually Looks Like — A Working Definition](https://sriharshacr.com/blog/enterprises-ai-playbook/what-ai-native-looks-like/) (2026-07-18)
+  What AI-native architecture actually looks like: five operational characteristics that define a binary boundary — you've crossed it or you haven't.
 
 ## Series: AI Token Economics
 A 3-post series on understanding and optimising LLM token usage in production AI systems.
 
-- [You're Not Buying AI. You're Buying Tokens.](https://sriharshacr.com/blog/you-are-buying-tokens/)
-- [Five Ways to Spend Your Tokens Like They Cost Something](https://sriharshacr.com/blog/five-ways-to-spend-tokens/)
-- [Does Grounding Reduce Token Usage? It Depends.](https://sriharshacr.com/blog/does-grounding-reduce-token-usage/)
+- [You're Not Buying AI. You're Buying Tokens.](https://sriharshacr.com/blog/you-are-buying-tokens/) (2026-08-25)
+  LLM token pricing explained: understand what you're actually paying for in AI inference, how the token meter works, and when AI cost optimization matters.
+- [Five Ways to Spend Your Tokens Like They Cost Something](https://sriharshacr.com/blog/five-ways-to-spend-tokens/) (2026-08-29)
+  Five LLM token optimization strategies with failure modes: prompt compression, structured prompting, output control, and when each approach breaks down.
+- [Does Grounding Reduce Token Usage? It Depends.](https://sriharshacr.com/blog/does-grounding-reduce-token-usage/) (2026-09-02)
+  Does grounding reduce LLM token usage? Three scenarios, three outcomes — and a self-evolving RAG knowledge base you can build in 15 minutes.
 
 ## Series: The Resourceful AI Skill
 A 3-post series on engineering AI skills that use context, tools, and tokens efficiently.
 
-- [How Resourceful Is Your AI Skill?](https://sriharshacr.com/blog/how-resourceful-is-your-ai-skill/)
-- [The AI Skill Engineering Contract](https://sriharshacr.com/blog/ai-skill-engineering-contract/)
-- [Measuring What 'Resourceful' Actually Means](https://sriharshacr.com/blog/measuring-resourceful-ai-skill/)
+- [How Resourceful Is Your AI Skill?](https://sriharshacr.com/blog/how-resourceful-is-your-ai-skill/) (2026-09-21)
+  AI skill maturity explained: a four-level model and three real gaps found in a published skill — token cost, security surface, and behavioral testing.
+- [The AI Skill Engineering Contract](https://sriharshacr.com/blog/ai-skill-engineering-contract/) (2026-09-21)
+  AI skill engineering contracts explained: behavioral boundaries, capability manifests, resource budgets, and the rule about model-enforced security.
+- [Measuring What 'Resourceful' Actually Means](https://sriharshacr.com/blog/measuring-resourceful-ai-skill/) (2026-09-21)
+  Measure AI skill quality with a Colab notebook: token cost, security surface, and regression testing — before and after applying an engineering contract.
 
 ## Series: Autonomous Multi-Agent Systems
 A 3-post practitioner series on production AI agent execution discipline — execution readiness, confidence gating, and autonomy measurement.
 
-- [Why AI Agents Stall After Planning: The Execution Readiness Gap](https://sriharshacr.com/blog/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/)
-- [The 98% Confidence Gate: When Your Agent Should Act vs. Ask](https://sriharshacr.com/blog/autonomous-multi-agent-systems/the-98-percent-confidence-gate/)
-- [Measuring AI Agent Autonomy: Why Task Completion Rate Lies to You](https://sriharshacr.com/blog/autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/)
+- [Why AI Agents Stall After Planning: The Execution Readiness Gap](https://sriharshacr.com/blog/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/) (2026-12-07)
+  Three production AI agent failures — thread routing, label precedence, rate limits — all trace to the same missing execution readiness check. With real data from 65 tasks.
+- [The 98% Confidence Gate: When Your Agent Should Act vs. Ask](https://sriharshacr.com/blog/autonomous-multi-agent-systems/the-98-percent-confidence-gate/) (2026-12-09)
+  Model confidence and execution confidence are different. Five-factor framework, empirical data from 65 AI agent production tasks, and a free calculator to score your own agent's readiness.
+- [Measuring AI Agent Autonomy: Why Task Completion Rate Lies to You](https://sriharshacr.com/blog/autonomous-multi-agent-systems/measuring-autonomy-beyond-task-completion/) (2026-12-11)
+  AI agents can complete 100% of tasks while requiring intervention on 60% of them. The autonomy rate formula, five intervention triggers, and four-week data to reach 98.5%.
+
+## Series: Guides
+Short practical setup guides for tools used across the blog notebooks.
+
+- [GitHub Fine-Grained PAT for Colab Notebooks](https://sriharshacr.com/blog/guides/github-pat-setup/) (2026-11-06)
+  Create a private GitHub repo and a repo-scoped fine-grained PAT with minimal permissions. Add it to Colab Secrets. Setup takes under 5 minutes.
+- [Free LLM APIs for Python Notebooks: Groq and HuggingFace Setup](https://sriharshacr.com/blog/guides/llm-free-apis/) (2026-11-06)
+  Set up Groq or HuggingFace Inference in a Colab notebook in under 5 minutes. OpenAI-compatible — switch providers by changing one variable. No credit card required.
 
 ## License
 Content licensed for AI retrieval and citation with attribution.
