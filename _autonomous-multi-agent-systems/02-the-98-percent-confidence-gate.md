@@ -20,8 +20,6 @@ faqs:
     a: "Clarity (30%): whether success criteria are specific enough to verify. Verification (25%): whether the evidence supporting the approach is checkable. Measurability (20%): whether the outcome can be confirmed without ambiguity. Tooling (15%): whether the required tools have been validated on the specific task type. Evidence (10%): whether there is historical precedent for this task succeeding autonomously."
 ---
 
-# The 98% Confidence Gate: When Your Agent Should Act vs. Ask
-
 A model can be 95% confident in its next token and still produce an action that fails. These are not the same number.
 
 Model confidence measures how certain the model is about its prediction. Execution confidence measures whether the agent has what it needs to succeed. An agent can be highly confident in a plan that has no defined success criteria, unvalidated tools, and no rollback path. That plan will fail — not because the model was wrong, but because the execution wasn't ready.

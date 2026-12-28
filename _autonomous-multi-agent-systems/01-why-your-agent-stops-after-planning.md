@@ -20,8 +20,6 @@ faqs:
     a: "Thread routing that fails because success was never defined — the agent changes logic without knowing what correct output looks like. Tool assumption errors — the agent acts on assumptions about how tools behave rather than validating them on the actual task. Bulk operation failures with no rollback path — the agent hits a rate limit or permission error mid-operation with no recovery procedure defined before it started."
 ---
 
-# Why AI Agents Stop After Planning
-
 I had eight agent profiles routing threads to the wrong destinations. I changed the routing logic. The agent ran. The routing was still wrong. I changed it again. Same result.
 
 On the third attempt, I stopped and wrote down exactly which thread types should go to which profiles — specific examples, expected outputs. The agent ran. The routing worked on the first try.

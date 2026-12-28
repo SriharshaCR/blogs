@@ -20,8 +20,6 @@ faqs:
     a: "Unclear success criteria (45% of interventions) — the agent cannot determine whether it completed the task correctly. Unvalidated tools (25%) — the agent encounters a tool failure it did not anticipate. Missing rollback path (15%) — the agent hits a failure state with no recovery procedure. Novel scenario (10%) — the task type has no historical precedent. Subjective judgment (5%) — the task requires a decision the agent was not designed to make."
 ---
 
-# Measuring AI Agent Autonomy: Why Task Completion Rate Lies to You
-
 An agent can complete 100% of tasks while requiring human intervention on every single one.
 
 That's not a hypothetical. It's a real failure mode — and task completion rate won't show it to you. If you're measuring whether your agent "finishes the task" and calling that your success metric, you're measuring the wrong thing.
