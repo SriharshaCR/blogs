@@ -91,4 +91,4 @@ plugins:
   - jekyll-feed
 
 # GA4 — add your Measurement ID here
-google_analytics: "G-VMPTZXH89K"
+google_analytics: "GTM-5Q5FCKLS"
