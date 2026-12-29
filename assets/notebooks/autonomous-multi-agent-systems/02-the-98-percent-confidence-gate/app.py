@@ -78,7 +78,7 @@ def calculate_confidence(clarity, verification, measurability, tooling, evidence
 
 *The 98% threshold is calibrated against known failure modes. It is a floor, not a guarantee.*
 
-*[Read the full framework →](https://sriharshacr.github.io/blogs/autonomous-multi-agent-systems/the-98-percent-confidence-gate/)*
+*[Read the full framework →](https://sriharshacr.com/blog/autonomous-multi-agent-systems/the-98-percent-confidence-gate/)*
 """
 
 
@@ -89,7 +89,7 @@ with gr.Blocks(title="Execution Confidence Gate Calculator") as demo:
 **Should your agent act or escalate?**
 Score the five execution readiness factors and get a routing decision.
 
-From the series [Autonomous Multi-Agent Systems](https://sriharshacr.github.io/blogs/autonomous-multi-agent-systems/) · [Connecting Dots 👉](https://sriharshacr.github.io/blogs/)
+From the series [Autonomous Multi-Agent Systems](https://sriharshacr.com/blog/autonomous-multi-agent-systems/) · [Connecting Dots 👉](https://sriharshacr.com/)
 """)
 
     with gr.Row():
