@@ -21,6 +21,8 @@ Harsha — Cloud Native Developer and AI Engineer. About: https://sriharshacr.co
   Your codebase captures what was built — never why. Decision archaeology failures cost teams more than missing docs. An LLM-curated KBA fixes that.
 - [AI Agent Silent Failure: What Happens When Nothing Happens](https://sriharshacr.com/blog/silent-failure-in-agentic-system/) (2026-11-16)
   Why AI agent silent failure happens on multi-hour tasks — and the one structural rule (decompose at hour 1, not hour 8) that prevents it.
+- [Why Your AI Agent Keeps Spamming (And How Hash-Based Dedup Fixes It)](https://sriharshacr.com/blog/agent-spam-problem/) (2026-12-31)
+  An AI agent posted 95 near-identical comments in 5 days. The fix was hash-based deduplication—but choosing what to hash is the real design problem.
 
 ## Series: The Enterprise AI Playbook
 A 13-post practitioner series on transforming enterprise systems into AI-native operations.

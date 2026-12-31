@@ -151,6 +151,8 @@ That's worth $40 to learn.
 
 Decomposition addresses the scope problem. The other half — knowing whether the agent is ready to start any given task — is execution confidence: [The 98% Confidence Gate](/blog/autonomous-multi-agent-systems/the-98-percent-confidence-gate/#why-model-confidence-isnt-enough) covers the five-factor scoring model and the threshold that routes 1.5% of tasks to human review while keeping everything else running autonomously.
 
+The inverse failure is just as real — an agent that *won't stop talking*. [Why your AI agent keeps spamming](/blog/agent-spam-problem/) traces a monitoring loop that posted 95 near-identical comments, and why the deterministic fix risks the opposite problem — silence — if you define its stable state too coarsely.
+
 ---
 
 **Four questions worth sitting with:**
