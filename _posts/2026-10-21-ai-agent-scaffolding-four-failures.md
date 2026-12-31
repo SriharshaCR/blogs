@@ -107,6 +107,8 @@ For a specific in-the-wild example of the Silent Cascade pattern — where an or
 
 For the execution readiness layer that sits before these failures — the check that runs before an agent starts — [Why Your Agent Stops After Planning](/blog/autonomous-multi-agent-systems/why-your-agent-stops-after-planning/#the-pattern) classifies the three triggers and the validation pattern that resolved 64 of 65 issues autonomously.
 
+For a harness gap that surfaces as noise rather than silence — an agent re-posting the same comment 95 times — [Why Your AI Agent Keeps Spamming](/blog/agent-spam-problem/) shows why idempotency needs a deterministic gate, not an LLM judgment.
+
 ---
 
 *In the next post: I build a config-driven harness from scratch — stateless, observable, and designed to prevent exactly these failures. [Building a Config-Driven Agentic Harness →](/blog/building-autonomee-config-driven-harness/#what-autonomee-is)*

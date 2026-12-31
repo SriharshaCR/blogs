@@ -155,6 +155,8 @@ Every team has that one senior person you find before making a big call — some
 
 At the core, this is just GitHub project management. Counsellor makes it special with the magical wand of AI.
 
+Counsellor is one agent in a small ecosystem of them. Another — a monitoring loop that posts status to GitHub issues — once [spammed 95 near-identical comments in five days](/blog/agent-spam-problem/), because its "have I already said this?" check asked an LLM instead of hashing stable state.
+
 ---
 
 **Reflection questions**
